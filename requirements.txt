@@ -1,6 +1,6 @@
 ecoshard
 flask
-gdal==2.4.1
+gdal==3.13.0
 pygeoprocessing==1.9.0
 numpy
 requests
